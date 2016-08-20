@@ -21,7 +21,9 @@ local mySensor = Evo.Sensor {
     -- example code, we'll show player current game tick
     local data = {}
     data[playerId] = {
-      value = { 'sensor.mySensor_value', game.tick }
+      value = { 'sensor.mySensor_value', game.tick },
+      color = '#f00', -- red
+      icon = { 'evo.icon_alert' }, -- prefix with alert icon
     }
     return data -- Evo will display the value to player
   end;
