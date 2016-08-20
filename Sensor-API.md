@@ -39,10 +39,10 @@ Your sensor can be further configured with additional settings. These must go in
 * **`autoHide`** - automatically hide sensor if it has no value? (`boolean`, optional, default: `true`)
   * `true` - sensor will only be shown if it has a value
   * `false` - when sensor has no value, the `default` value will be shown (if default not specified, an empty line will appear in the HUD)
-* **`caption`** - on-screen name of your sensor (`locale`, mandatory)
+* **`caption`** - on-screen name of your sensor (`locale`, **mandatory**)
 * **`color`** - initial color used to display the sensor value (`color`, optional, default: `'#fff'`)
 * **`default`** - default value of your sensor (`locale`, optional, default: `nil`)
-* **`id`** - unique id for your sensor (`string`, mandatory)
+* **`id`** - unique id for your sensor (`string`, **mandatory**)
 * **`minTicks`** - minimum number of game ticks between updates (`number`, optional, default: `60` = 1 second)
 * **`mode`** - default display mode for your sensor (`string`, optional, default: `'off'`)
   * `'off'` - off by default, players must enable it in Evo options (recommended)
