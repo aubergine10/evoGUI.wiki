@@ -66,10 +66,10 @@ Your sensor can be further configured with additional settings. These must go in
 
 Sensors have several events, to handle them all you need to do is define the relevant event handler in your `Evo.Sensor{ }` definition.
 
-* [`onOptionHUD`](sensor.onOptionHUD) - user clicked custom [Options](Options) button
 * [`onDisable`](sensor.onDisable) - player disabled your sensor
 * [`onEnable`](sensor.onEnable) - player enabled your sensor
-* [`onOption`](sensor.onOption) - player changed sensor options
+* [`onOptionHUD`](sensor.onOptionHUD) - user clicked custom [Options](Options) button
+* [`onSetting`](sensor.onSetting) - player changed sensor options
 * [`onUpdate`](sensor.onUpdate) - sensor data update required
 
 ## Methods
